@@ -1,0 +1,6 @@
+/**:
+  ros__parameters:
+    # Bench-tested B200 pulse endpoints with the steering linkage disconnected.
+    # The driving range is further limited by servo_min and servo_max in vesc.yaml.
+    pulse_min_us: 750
+    pulse_max_us: 2250
